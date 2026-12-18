@@ -2,7 +2,7 @@ from fastapi import APIRouter,HTTPException,status
 from database import productsDB
 from pydantic import BaseModel
 
-router=APIRouter(prefix="/products")
+router=APIRouter(prefix="/products",tags=["products"])
 
 
 class Products(BaseModel):
